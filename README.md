@@ -2,15 +2,25 @@
 
 A small open-source Android infrared remote for Gree air conditioners. Controls: power, temperature (16–30 °C), mode, fan, vertical swing, turbo, sleep and display light. Two remote profiles are available: YAW1F and YBOFB.
 
+## Remote preview
+
+![Illustrated preview of the app's remote controls](docs/remote-preview.svg)
+
+*Illustration of the controls in the current Android app. Button appearance may vary by device and Android theme.*
+
+## Download and install
+
+**[Download the Android APK (v0.1.0)](https://github.com/atif11802/gree-ac-remote/releases/download/v0.1.0/app-debug.apk)** · [View the release and source archives](https://github.com/atif11802/gree-ac-remote/releases/tag/v0.1.0)
+
+On your Android phone, tap the APK link, open the downloaded file and allow installation from your browser or Files app if prompted. The app needs a built-in IR emitter; installation alone cannot add infrared hardware.
+
 ## Requirements
 
 - Android 6.0 or later and a **built-in infrared transmitter** that supports 38 kHz.
 - A compatible Gree indoor unit. Check the original remote's model before trying either profile.
 - The app cannot control a Wi-Fi-only AC; it does not connect to Gree cloud services.
 
-## Download
-
-After this repository is made public and a `v*` tag is pushed, download `app-debug.apk` from the [latest release](../../releases/latest). Android may ask you to allow installation from your browser. Releases use Android's **development signing key**, so a later APK from another build may not update an earlier installation without uninstalling it first.
+Releases use Android's **development signing key**, so a later APK from another build may not update an earlier installation without uninstalling it first.
 
 ## Build
 
@@ -32,3 +42,4 @@ Point the IR end of the phone at the AC. Select the remote profile matching your
 This implementation targets the 64-bit Gree family used by several remotes. Gree has other protocol variants, and some models interpret features differently. A successful protocol test proves the bytes and timings produced by the code, **not physical compatibility** with your particular AC. No physical AC test or signed production release is claimed. Further details: [docs/PROTOCOL.md](docs/PROTOCOL.md).
 
 Not affiliated with or endorsed by Gree Electric Appliances. Licensed under [MIT](LICENSE).
+
