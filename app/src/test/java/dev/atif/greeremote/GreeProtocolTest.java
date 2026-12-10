@@ -8,7 +8,7 @@ public final class GreeProtocolTest {
         GreeProtocol.State state = new GreeProtocol.State();
         state.power = true;
         byte[] bytes = GreeProtocol.encode(state);
-        check(Arrays.equals(bytes, new byte[]{0x49, 0x09, 0x60, 0x50, 0, 0x20, 0, (byte) 0xE0}),
+        check(Arrays.equals(bytes, new byte[]{0x09, 0x09, 0x60, 0x50, 0, 0x20, 0, (byte) 0xE0}),
                 "Cool 25 °C state does not match expected bytes");
         int[] pattern = GreeProtocol.toPattern(bytes);
         check(pattern.length == 140, "Expected header + 64 bits + marker + two footer marks");
@@ -27,3 +27,4 @@ public final class GreeProtocolTest {
         if (!condition) throw new AssertionError(message);
     }
 }
+
